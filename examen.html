@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Colegio Franklin Delano Roosevelt - Puerto Cortés, Honduras">
+    <title>Centro de educación media gubernamental Franklin Delano Roosevelt</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+      
+          body {
+            background-image: url('img/fondo.jpg'); /* CORREGIDO */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+        header {
+            background-color: #4e4caf;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: rgb(255, 255, 255);
+            padding: 14px 20px;
+            text-align: center;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        section {
+            padding: 20px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        .promo-gallery {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+  perspective: 1000px; /* Necesario para el efecto 3D */
+}
+
+.flip-card {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* Mantiene forma cuadrada */
+  cursor: pointer;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner,
+.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.flip-card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.flip-card-back {
+  background-color: #231581;
+  color: white;
+  transform: rotateY(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  padding: 10px;
+  text-align: center;
+}
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .contact-form button {
+            background-color: #af9d4c;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .contact-form button:hover {
+            background-color: #45a049;
+        }
+        /* Estilos para el botón "Regresar arriba" */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 18px;
+            display: none; /* Inicialmente oculto */
+        }
+        .scroll-to-top:hover {
+            background-color: #45a049;
+        }
+          .centrado {
+      text-align: center;
+      list-style: none; /* quita viñetas si quieres */
+    }
+
+    .centrado img {
+      display: block;
+      margin: 10px auto; /* centra la imagen */
+    }
+        
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Centro de educación media gubernamental Franklin Delano Roosevelt</h1>
+    <p>Puerto Cortés, Honduras</p>
+    <img src="C:\Users\Allison\Videos\476803499_1336681297563786_2893808794753590019_n.jpg" width="400" height="250">
+
+</header>
+
+<nav>
+    <a href="#historia">Historia</a>
+    <a href="#informacion">Información</a>
+    <a href="#80rio">80 Aniversario</a>
+    <a href="#carreras">Carreras</a>
+    <a href="#promo">Promo 2025 BTPI</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#Localización e Infraestructura">Contacto</a>
+</nav>
+
+<section id="historia">
+    <h2 class="centrado">Historia del Colegio</h2>
+    <p>El Colegio Franklin Delano Roosevelt se fundó con el objetivo de ofrecer educación de calidad en Puerto Cortés. A lo largo de los años, ha crecido en infraestructura y prestigio, convirtiéndose en uno de los centros educativos más importantes de la región. Con una visión de futuro, se dedica a formar jóvenes líderes que aporten al desarrollo de la sociedad hondureña.</p>
+<p>Después de varios intentos por crear un Instituto de Educación Media, un grupo de 
+personas de la comunidad apoyados por la Logia Masónica y Club Rotario, se constituyen 
+en Sociedad de Padres de Familia, cuyo objetivo primordial era la fundación del Instituto. </p>
+<p>Es importante hacer notar que la primera directiva de la sociedad estaba integrada por: </p>
+<p>Br. Alberto Cartas Quiroz Presidente.</p> <p>Dr. Jacobo Núñez Hércules Vice Presidente. </p><p>
+Secretario Coronel José Urbizo.</p><p>Tesorero Rafael Prince, Fiscal Lic. </p><p>Marco Tulio Mendoza, 
+Vocales doña Catalina Castillo. </p><p>Salomón Castellón. </p><p>Profesores Rosa de Estrada y Tobías
+Valencia y Dolores Cubero José</p>
+<p>Se procede a solicitar la Personería Jurídica y mediante Acuerdo No. 1995 del 26 de abril 
+de 1944 se concede. </p>
+<p>El objetivo de la Asociación </p><p>Articulo 1-La Asociación de Padres de Familia de Puerto 
+Cortés, tienen por objeto fundar, hacer funcionar y mejorar indefinidamente en esta 
+ciudad un Instituto Normal Mixto que llevará el nombre de Franklin Delano Roosevelt. </p>
+<p>Artículo 2- En dicho establecimiento se harán estudios de Magisterio. Bachillerato y de 
+Aplicación de Comercio. Artículo 5to. La Junta Directiva será la administradora del 
+Instituto Normal y al efecto nombrará al Director, Profesores y demás empleados, así 
+como un presupuesto de los sueldos y gastos. La sociedad solicitó formalmente la 
+apertura del Instituto en 1945 a través del Abogado Roberto Ramírez y según consta en 
+el archivo libro 64 de Acuerdos está el ACUERDO No. 1030 del 26 de junio de 1945 del 
+PALACIO NACIONAL que después de tres CONSIDERANDOS el, POR TANTO. - El 
+Presidente de la República en uso de las facultades que le confiere el Artículo 215. 
+párrafo último y 200 del Código de Institución Pública, leyendo: 1- Autorizar el 
+funcionamiento del Instituto Normal Franklin Delano Roosevelt en la ciudad de Puerto 
+Cortés, en el que se harán estudios para optar los títulos de Bachiller en Ciencias y Letras, 
+Maestro de Enseñanza Primaria Urbana y de Perito Mercantil y Contador Público. 2-El 
+Instituto Normal FDR, queda sujeto a todas las disposiciones que para los 
+establecimientos docentes privados contiene el Código de Instrucción Pública y 
+Reglamento General de Enseñanza Normal, Secundaria y de Aplicación al Comercio. 
+Comuníquese. (f) Carias A.- El Secretario de Estado en el Despacho de Educación Pública. 
+(f) Ángel G. Hernández. Y el Acuerdo No. 1031 se refiere al Reglamento Interno. </p>
+
+<p>Originalmente el Instituto empezó a funcionar en el edificio de la Logia Masónica, luego 
+en los bajos de la Comandancia de Armas, después en el Pabellón de la Alegría que se 
+conoció posteriormente como la Mulera y por último a las modernas instalaciones 
+actuales. </p>
+<p>Entre los organizadores del Instituto podemos mencionar al Profesor Rubén Alvarado 
+Peña que se constituyó en el primer director. </p>
+<p>El Instituto surgió de carácter privado y en 1965 se constituye en semi-oficial y en 1981 
+de carácter oficial, logro obtenido gracias a la lucha tenaz tanto del personal como 
+alumnos, padres de familia y pueblo esto sucedió en agosto de 1979.
+Para 1986 el Instituto contaba con tres modalidades de estudio que eran: Educación 
+Comercial, con tres secciones, en el año 87 se experimenta un acelerado proceso de 
+transformación cuantitativa reflejada en el incremento de la matrícula y personal 
+laborante, ha habido logros en diferentes aspectos.</p>
+</section>
+
+<section id="informacion">
+    <h2 class="centrado">Información del Colegio</h2>
+    <p>El Colegio Franklin Delano Roosevelt está comprometido con la educación integral de sus estudiantes. Ofrecemos un enfoque académico que abarca tanto las ciencias, humanidades, arte y tecnología. Nuestro equipo de docentes está altamente capacitado y motivado para brindar una enseñanza que prepare a los estudiantes para enfrentar los retos del futuro.</p>
+ <p>El Instituto Franklin Delano Roosevelt fue fundado oficialmente en junio de 1945 para ofrecer educación media en Puerto Cortés. Su creación fue impulsada por la Sociedad de Padres de Familia, con apoyo de la Logia Masónica y el Club Rotario. La personería jurídica se otorgó en 1944 mediante el acuerdo No. 1995 del 26 de abril y su funcionamiento fue autorizado oficialmente el 26 de junio de 1945</p>
+
+
+
+<p>Originalmente funcionó en diversos locales provisionales como la logia masónica, la comandancia de armas y otros edificios históricos antes de establecerse en su sede actual 
+</p>
+
+<p>El nombre del instituto se atribuye tanto al aporte de una figura de origen estadounidense vinculada a los fundadores, como a la admiración por el presidente Franklin D. Roosevelt 
+</p>
+<p>En 1979, una intensa lucha estudiantil y social exigió la oficialización de la institución, logrando que el Estado asumiera el pago de salarios docentes en 1981, consolidando así su carácter oficial</p>
+</p></section>
+<section id="80rio">
+    <h2 class="centrado">80 Aniversario</h2>
+    <p>Ochenta años formando generaciones, construyendo futuro. ¡Gracias a todos los docentes por su compromiso y entrega!</p>
+    <img src="C:\Users\Allison\Videos\513557692_1449667466265168_8084834581839799983_n.jpg" style="display: block; margin: 10px auto; cursor: pointer;" alt="informática" width="600" height="350" onclick="window.open(this.src, '_blank');" style="cursor:pointer;">
+</section>
+<section id="Localización e Infraestructura">
+    <h2 class="centrado">Localización e Infraestructura</h2>
+<p>Ubicación:Barrio El Porvenir sobre la carretera CA‑13 (Puerto Cortés ↔ Omoa)</p>
+
+
+<p>Dirección exacta según el blog oficial R399+383, Puerto Cortés, Cortés, Honduras” </p>
+
+<p>La zona es céntrica y cercana a referencias como la fábrica Three H y el Hospital de Área 
+Centro de Rehabilitación Puerto Cortés </p>
+
+
+<p>En cuanto a infraestructura, en 2007 se inauguró un segundo edificio con 16 aulas equipadas, para atender unos 800 estudiantes y aliviar el hacinamiento 
+Una nueva ampliación, con otra etapa de 16 aulas, se inauguró en febrero (año no especificado, pero anunciado en 2025) mejorando capacidad hasta aproximadamente 5,000 estudiantes. </p>
+</section>
+<section id="carreras">
+    <h2 class="centrado">Carreras que ofrecemos</h2>
+    <ul>
+        <li class ="centrado">BTP Informatica/Robotica</li>
+        <P>El BTP en Informática con Robótica es una carrera técnica orientada a formar estudiantes en programación, mantenimiento de equipos, redes, electrónica y robótica aplicada. Tiene una jornada extendida (36 a 54 horas semanales) y prepara al egresado para trabajos tecnológicos o estudios universitarios relacionados con ingeniería o informática. El plan de estudios incluye materias como lógica de programación, robótica educativa, inglés técnico, electrónica, diseño de aplicaciones y redes de datos.</P>
+        <img src="c:\Users\Allison\Pictures\IMG-20250718-WA0040.jpg" style="display: block; margin: 10px auto; cursor: pointer;" alt="informática" width="600" height="350" onclick="window.open(this.src, '_blank');" style="cursor:pointer;">>
+        <li class ="centrado">BTP Ciencias y hHumanidades</li>
+        <p>El BTP en Ciencias y Humanidades está diseñado para estudiantes que desean una preparación académica fuerte para continuar estudios universitarios. Abarca asignaturas como literatura, historia, filosofía, matemáticas y ciencias naturales. El enfoque es teórico, crítico y humanístico. Esta carrera permite el ingreso a cualquier carrera universitaria y dura generalmente dos años.</p>
+        <img src="https://scontent-gua1-1.xx.fbcdn.net/v/t39.30808-6/484145822_1365609708004278_7275038302240108606_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHelZPtHghyDT0S08lZYKzT3TN_J39sVCrdM38nf2xUKh_sm9Qx_ZJc96aiS00YuFyXml1pOPRtk3Uuf8Z_blmg&_nc_ohc=b3c1lrAMze8Q7kNvwFrv-Xy&_nc_oc=AdlFqN2qMpQ5MsbQirexeImcCrXR-ljsEY0w4VFEPpiqDpCgv70J5tfJuScEAtY0qWN_GdQUunrQMm7Xtrn4D57p&_nc_zt=23&_nc_ht=scontent-gua1-1.xx&_nc_gid=1CyOH-W59EgIpUyAs3FreQ&oh=00_AfUXTHW0-e2Az-iFXnvlnTT7HdYGA01gLJsA-4aRXXg7zg&oe=68A9988A" style="display: block; margin: 10px auto; cursor: pointer;" alt="annette" width="600" height="350" onclick="window.open(this.src, '_blank');" style="cursor:pointer;">
+      <li class ="centrado">BTP Maritimo Portuario</li>
+        <p>El BTP Marítimo Portuario se ofrece principalmente en zonas costeras como Puerto Cortés. Prepara a estudiantes para desempeñarse en actividades portuarias, logística, transporte marítimo, operaciones de carga y normativa marítima. Incluye asignaturas de comercio exterior, operaciones portuarias y seguridad en puertos.</p>
+       <img src="C:\Users\Allison\Videos\506795788_724016723903951_4333783701079065167_n.jpg" style="display: block; margin: 10px auto; cursor: pointer;" alt="si" width="600" height="350"onclick="window.open(this.src, '_blank');" style="cursor:pointer;">
+         <li class ="centrado">BTP en Contaduría y Finanza</li>
+        <p>El BTP en Contaduría y Finanzas prepara a los estudiantes en temas contables, financieros y fiscales. Se les enseña contabilidad general, sistemas contables computarizados, auditoría básica, legislación tributaria y finanzas empresariales. Los egresados pueden trabajar en empresas o seguir carreras universitarias afines.</p>
+        <img src="https://scontent-gua1-1.xx.fbcdn.net/v/t39.30808-6/508880579_1312022407598228_6201015280143504471_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeFGmm0lW2fxloSu6L5QuIb_ddI6hvFZndp10jqG8Vmd2lXvZwP0R5ersDTFyKAsUDp-ND4VI4GDbFGlpz34ZKxJ&_nc_ohc=Es0sAoQE3YUQ7kNvwHBEuD6&_nc_oc=AdmTaqv_lvENyPCSaE0otonZzfVHGyTcj0QHf89YH-ULI6Zdw0fCQ6ZuSA_kUgFg90M&_nc_zt=23&_nc_ht=scontent-gua1-1.xx&_nc_gid=1RVLOJ5jpA-I8mPH6DM81Q&oh=00_AfUtm2ke6rCOlA8j7O2bVlyIzeU_K21lOc6JAZmOo-FW9A&oe=68A9BAC9" style="display: block; margin: 10px auto; cursor: pointer;" alt="annette" width="600" height="350" onclick="window.open(this.src, '_blank');" style="cursor:pointer;">
+       <li class ="centrado">BTP en Banca y finanzas</li>
+        <p>el BTP en Banca y Finanzas está enfocado en el sistema financiero y bancario. Los estudiantes aprenden sobre productos financieros, gestión de cuentas, atención al cliente, créditos, inversiones, legislación bancaria y operaciones monetarias. Esta carrera es ideal para quienes deseen trabajar en instituciones bancarias, cooperativas o financieras, o continuar estudios en economía o finanzas.</p>
+        <img src="c:\Users\Allison\Videos\images (1).jpg" style="display: block; margin: 10px auto; cursor: pointer;" alt="si" width="600" height="350" onclick="window.open(this.src, '_blank');" style="cursor:pointer;">
+      <li class ="centrado">BTP en Administración de Empresas</li>
+        <p>El BTP en Administración de Empresas forma jóvenes con habilidades para gestionar pequeñas o medianas empresas. Aprenden sobre recursos humanos, mercadeo, administración estratégica, finanzas y proyectos. El perfil de egreso incluye competencias en liderazgo, emprendimiento y gestión organizacional.</p>
+          <img src="https://scontent-gua1-1.xx.fbcdn.net/v/t39.30808-6/507982878_1312022264264909_3519459509346528210_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeHMw003iLiSIqv1PTyC7fZ2FDV0A7iclY4UNXQDuJyVjhO9gbDcHTlsmdUatkwaCEDkv45agjXVZAipIjEiI3Lt&_nc_ohc=_pOLsYe9Y-kQ7kNvwEIe4-K&_nc_oc=AdmXf3XqyLyR-mU1mA8nLteueF0k2JWhlXX-GvQRJlX-6-O3b4cXHOhSn6njSmIQCRToiYFL0b_QStXrmO3w6bKN&_nc_zt=23&_nc_ht=scontent-gua1-1.xx&_nc_gid=056Y-MCVrD3lp4zgc9km5w&oh=00_AfUKiBwIZy0RpycbETrbDN7rxsXmdtIQiNoOn5r0GKvPLw&oe=68A999C4" style="display: block; margin: 10px auto; cursor: pointer;" alt="" width="600" height="350" onclick="window.open(this.src, '_blank');" style="cursor:pointer;">
+        
+        <li class ="centrado"> BTP en Hotelería y Turismo</li>  
+          <p>El BTP en Hotelería y Turismo capacita a estudiantes en la atención al cliente, operación de hoteles, organización de eventos y promoción turística. Incluye prácticas en empresas del rubro y formación en idiomas, protocolo y cultura general. Es muy relevante en zonas turísticas de Honduras.</p>
+          <img src="c:\Users\Allison\Videos\531431561_1169525798529019_4312091953049051053_n.jpg" style="display: block; margin: 10px auto; cursor: pointer;" alt="si" width="600" height="350" onclick="window.open(this.src, '_blank');" style="cursor:pointer;" style="display: block; margin: 10px auto; cursor: pointer;">>
+          <li class ="centrado">BTP en Construcciones Metálicas</li>
+          
+        <p>El BTP en Construcciones Metálicas se orienta a la formación técnica en diseño, fabricación y montaje de estructuras metálicas. Incluye conocimientos en soldadura, lectura de planos, estructuras y seguridad industrial. Los egresados pueden insertarse en el sector de la construcción, metalurgia o continuar estudios técnicos superiores.</p>
+    <img src="c:\Users\Allison\Videos\480453386_960527626259070_8699777779681036957_n.jpg"style="display: block; margin: 10px auto; cursor: pointer;"alt="si" width="600" height="350" onclick="window.open(this.src, '_blank');" style="cursor:pointer;" style="display: block; margin: 10px auto; cursor: pointer;">
+  
+    </ul>
+
+    <p>Los estudiantes pueden elegir entre varias especialidades según sus intereses y habilidades. Todos los programas están diseñados para asegurar una formación integral y exitosa.</p>
+</section>
+
+<section id="promo" class="promo">
+  <h2 class="centrado">PROMOCIÓN 2025</h2>
+  <p class ="centrado">BACHILLERATO TÉCNICO PROFESIONAL EN INFORMÁTICA</p>
+
+  <div class="promo-gallery">
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.07 PM (3).jpeg" alt="Ada Belen Garcia Bonilla">
+        </div>
+        <div class="flip-card-back">
+          <p>Ada Belen Garcia Bonilla</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.07 PM (2).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Alisson Ahani Figueroa Albarado</p>
+        </div>
+      </div>
+    </div>
+ <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.15 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Allison Andrea Cruz Garcia</p>
+        </div>
+      </div>
+    </div>
+ <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.47.15 PM (2).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Alma Yoselin Garcia Aguilar</p>
+        </div>
+      </div>
+    </div>
+ <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.07 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Andrea Joelly Madrid Duron</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.12 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Andrea Jovita Funez Pavon</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.15 PM (3).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Bessy Abigail Soriano Mayorga</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.12 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Claudeth Alejandra Hernandez Nuñez</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.47.14 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Damaris Alexandra Soto Cruz</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.11 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Darlyn Yamileth Orellana Lopez</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.47.15 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Dilia Fernandez Medina</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.14 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Eliani Valeria Cloros Quintano</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.12 PM (2).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Genesis Anahi Orellana Garcia</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.13 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Glenda Elizabeth Sales Guzman</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.14 PM (2).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Heibi Yoliveth Alfaro Ebanks</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.13 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Heidan Nataly MC Kenzie Talavera</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.06 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Heydi Melecia Munguia Rodriguez</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.10 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Josselin Vanessa Pineda Ramos</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.14 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Kristy Nahomy Gutierrez Barahona</p>
+        </div>
+      </div>
+    </div><div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.13 PM (2).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Marien Anahi Rivera Rodriguez</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.47.15 PM (3).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Marta Marina Cruz Vargas</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.10 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Merlyn Janeth Navarro Bueso</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.15 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Rosa Adilia Espinal Mondragon</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.09 PM (3).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Sulmi Vanessa Rodriguez Martinez</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.47.13 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Yaritza Sarahi Velsasquez Martinez</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.07 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Abner Jese Zaldivar Caballero</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.11 PM (3).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Ashton Julien Ordoñez Ulloa</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.47.15 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>David Alejandro Martell Padilla</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.08 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Hefer Medina Escobar</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.09 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Jared Alberto Urbina Leiva</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.11 PM (2).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Jared Alejandro Gavarrete Lopez</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.47.14 PM (2).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Jayson Joel Howell Maradiaga</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.08 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Jefferson Nahum Bennett Guerrero</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.09 PM (2).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Jery Jahel Caballero Vargas</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.47.14 PM.jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Job Antonio Cruz Funes</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.11 PM (4).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Luis David Argueta Erazo</p>
+        </div>
+      </div>
+    </div>
+<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.11 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Orlin Gualberto Luna Benitez</p>
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="c:\Users\Allison\Downloads\WhatsApp Image 2025-08-19 at 2.45.09 PM (1).jpeg" alt="Estudiante 2">
+        </div>
+        <div class="flip-card-back">
+          <p>Oscar David Milla Hernandez</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>Para más información, puedes ponerte en contacto con nosotros a través de los siguientes medios:</p>
+    <ul>
+        <li><strong>Dirección:</strong> Calle Principal, Puerto Cortés, Honduras</li>
+        <li><strong>Teléfono:</strong> +504 1234-5678</li>
+        <li><strong>Correo electrónico:</strong> contacto@colegiostudiosos.hn</li>
+    </ul>
+
+    <h3>Formulario de Contacto</h3>
+    <form class="contact-form" action="mailto:contacto@colegiostudiosos.hn" method="POST" enctype="multipart/form-data">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo Electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+        <button type="submit">Enviar Mensaje</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Colegio Franklin Delano Roosevelt. Todos los derechos reservados.</p>
+</footer>
+
+<!-- Botón para regresar arriba -->
+<button class="scroll-to-top" id="scrollToTopBtn" onclick="scrollToTop()">↑</button>
+
+<script>
+    // Mostrar el botón de "Regresar arriba" cuando se hace scroll
+    window.onscroll = function() {
+        let scrollToTopBtn = document.getElementById("scrollToTopBtn");
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            scrollToTopBtn.style.display = "block"; // Mostrar el botón
+        } else {
+            scrollToTopBtn.style.display = "none"; // Ocultar el botón
+        }
+    };
+
+    // Función para hacer scroll hacia arriba
+    function scrollToTop() {
+        document.body.scrollTop = 0; // Para Safari
+        document.documentElement.scrollTop = 0; // Para Chrome, Firefox, IE y Opera
+    }
+</script>
+<script>
+  document.querySelectorAll('.flip-card').forEach(card => {
+    card.addEventListener('click', () => {
+      card.classList.toggle('flipped');
+    });
+  });
+</script>
+
+</body>
+</html>
